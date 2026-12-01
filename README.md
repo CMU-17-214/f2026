@@ -291,7 +291,7 @@ The schedule below reflects our current plans, but is subject to change.
     </tr>
     <tr>
       <td>Fri, Dec 4</td>
-      <td><span class="rec">Lab 13</span> Make It Observable</td>
+      <td><span class="rec">Lab 13</span> <a href="https://github.com/CMU-17-214/f2026/blob/main/labs/lab13.md" target="_blank" rel="noopener">Security Triage</a></td>
     </tr>
   </tbody>
   <tbody>
